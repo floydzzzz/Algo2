@@ -4,6 +4,7 @@ public class main {
     
     System.out.print("g");
     int x=10;
+    int y=x;
 }
 
 }
